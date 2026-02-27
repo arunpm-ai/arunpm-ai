@@ -21,7 +21,7 @@ Learning AI systems by building and experimenting in public.
 ---
 
 ## Projects (Work in Progress)
-Coming soon — building in public.
+Coming soon : building in public.
 
 ---
 
